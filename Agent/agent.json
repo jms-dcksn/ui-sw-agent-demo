@@ -13,8 +13,7 @@
       "Question": {
         "type": "string"
       }
-    },
-    "title": "Inputs"
+    }
   },
   "outputSchema": {
     "type": "object",
@@ -28,11 +27,9 @@
   "metadata": {
     "storageVersion": "47.0.0",
     "isConversational": false,
-    "showProjectCreationExperience": true,
-    "targetRuntime": "pythonAgent"
+    "showProjectCreationExperience": true
   },
   "type": "lowCode",
-  "projectId": "f7944875-007d-4860-ab8f-a14b9cc3e9f9",
   "messages": [
     {
       "role": "system",
@@ -54,5 +51,6 @@
         }
       ]
     }
-  ]
+  ],
+  "projectId": "f7944875-007d-4860-ab8f-a14b9cc3e9f9"
 }
