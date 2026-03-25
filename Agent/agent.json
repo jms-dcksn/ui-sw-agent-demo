@@ -1,0 +1,58 @@
+{
+  "version": "1.1.0",
+  "settings": {
+    "model": "gpt-4.1-2025-04-14",
+    "maxTokens": 16384,
+    "temperature": 0,
+    "engine": "basic-v2",
+    "maxIterations": 25
+  },
+  "inputSchema": {
+    "type": "object",
+    "properties": {
+      "Question": {
+        "type": "string"
+      }
+    },
+    "title": "Inputs"
+  },
+  "outputSchema": {
+    "type": "object",
+    "properties": {
+      "content": {
+        "type": "string",
+        "description": "Output content"
+      }
+    }
+  },
+  "metadata": {
+    "storageVersion": "47.0.0",
+    "isConversational": false,
+    "showProjectCreationExperience": true,
+    "targetRuntime": "pythonAgent"
+  },
+  "type": "lowCode",
+  "projectId": "f7944875-007d-4860-ab8f-a14b9cc3e9f9",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are an agentic assistant. Answer the question provided and use tools where needed.",
+      "contentTokens": [
+        {
+          "type": "simpleText",
+          "rawString": "You are an agentic assistant. Answer the question provided and use tools where needed."
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": "{{Question}}",
+      "contentTokens": [
+        {
+          "type": "variable",
+          "rawString": "input.Question"
+        }
+      ]
+    }
+  ]
+}

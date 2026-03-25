@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:uipath="http://uipath.org/schema/bpmn" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" id="x-uipath-initial-diagram" targetNamespace="http://www.omg.org/spec/BPMN/20100524/MODEL" exporter="UiPath Studio Web (https://uipath.com)" exporterVersion="747a2010">
+  <bpmn:process id="Process_1" name="Process" isExecutable="false">
+    <bpmn:extensionElements>
+      <uipath:migrationVersion version="11.5" />
+    </bpmn:extensionElements>
+    <bpmn:startEvent id="Event_start" name="Start event">
+      <bpmn:extensionElements>
+        <uipath:entryPointId value="9d436cc6-352c-417f-892c-050fc58b3b0a" />
+      </bpmn:extensionElements>
+      <bpmn:outgoing>edge_Event_start-Activity_JmzwKl</bpmn:outgoing>
+    </bpmn:startEvent>
+    <bpmn:task id="Activity_JmzwKl" name="Run Agent">
+      <bpmn:incoming>edge_Event_start-Activity_JmzwKl</bpmn:incoming>
+      <bpmn:outgoing>edge_Activity_JmzwKl-Event_SucAdv</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:endEvent id="Event_SucAdv">
+      <bpmn:incoming>edge_Activity_JmzwKl-Event_SucAdv</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:sequenceFlow id="edge_Event_start-Activity_JmzwKl" sourceRef="Event_start" targetRef="Activity_JmzwKl" />
+    <bpmn:sequenceFlow id="edge_Activity_JmzwKl-Event_SucAdv" sourceRef="Activity_JmzwKl" targetRef="Event_SucAdv" />
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="BPMNDiagram_1">
+    <bpmndi:BPMNPlane id="BPMNPlane_1" bpmnElement="Process_1">
+      <bpmndi:BPMNShape id="S_Event_start" bpmnElement="Event_start">
+        <dc:Bounds x="308" y="318" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="308" y="359" width="36" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_Activity_JmzwKl" bpmnElement="Activity_JmzwKl">
+        <dc:Bounds x="392" y="296" width="100" height="80" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="392" y="381" width="100" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_Event_SucAdv" bpmnElement="Event_SucAdv">
+        <dc:Bounds x="540" y="318" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="540" y="359" width="36" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="BPMNEdge_edge_Event_start-Activity_JmzwKl" bpmnElement="edge_Event_start-Activity_JmzwKl">
+        <di:waypoint x="344" y="336" />
+        <di:waypoint x="392" y="336" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="BPMNEdge_edge_Activity_JmzwKl-Event_SucAdv" bpmnElement="edge_Activity_JmzwKl-Event_SucAdv">
+        <di:waypoint x="492" y="336" />
+        <di:waypoint x="540" y="336" />
+      </bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>
